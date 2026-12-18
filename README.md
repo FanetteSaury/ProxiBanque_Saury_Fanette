@@ -1,5 +1,9 @@
 # ProxiBanque
 
+> **Note pour le professeur**
+>
+> Ce README reprend l'analyse que j'avais rédigée sur papier, reformulée par Claude (IA), y compris le diagramme de classes UML. Claude a aussi ajouté les informations de version (Java, Spring Boot, Hibernate, H2, Lombok, Maven).
+
 API REST de gestion bancaire pour les conseillers de ProxiBanque, en **architecture en couches** avec Spring Boot.
 
 Projet de synthèse JEE / Spring Boot, EPITA S7.
@@ -19,12 +23,15 @@ La base est en mémoire et rechargée à chaque démarrage depuis `src/main/reso
 
 ## Stack
 
-| Élément | Choix |
+| Élément | Version |
 |---|---|
-| Langage | Java 21 |
-| Framework | Spring Boot 4 (Web MVC, Data JPA, Validation) |
-| Base | H2 en mémoire |
-| Outils | Lombok, Maven |
+| Java | 21 |
+| Spring Boot | 4.2.1 (Web MVC, Data JPA, Validation) |
+| Spring Framework | 7.1.1 |
+| Hibernate ORM | 7.4.18 |
+| H2 (base en mémoire) | 2.5.252 |
+| Lombok | 1.18.48 |
+| Maven (wrapper) | 3.10.2 |
 
 ## Architecture en couches
 

@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/ProxiBanque_Saury_Fanette.iml" filepath="$PROJECT_DIR$/.idea/ProxiBanque_Saury_Fanette.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/proxibanque.iml" filepath="$PROJECT_DIR$/.idea/proxibanque.iml" />
     </modules>
   </component>
 </project>
